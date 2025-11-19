@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "title": "Basic Plan",
+    "price": 29,
+    "description": "Best for beginners who want to start their fitness journey.",
+    "features": [
+      "Access to gym (8AM - 8PM)",
+      "Cardio & weight section use",
+      "1 fitness assessment",
+      "Locker facility",
+      "No personal trainer",
+      "Basic workout guide",
+      "Free body weight measurement"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Pro Plan",
+    "price": 49,
+    "description": "Perfect for regular gym users with trainer support.",
+    "features": [
+      "24/7 gym access",
+      "Personal trainer (4 sessions/month)",
+      "Diet & workout chart",
+      "Group classes included",
+      "Free Wi-Fi & locker",
+      "Mobile app access",
+      "Weekly fitness report",
+      "Free yoga session (1/month)",
+      "Discount on supplements"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Elite Plan",
+    "price": 79,
+    "description": "Premium package for serious fitness goals.",
+    "features": [
+      "24/7 unlimited access",
+      "Dedicated personal trainer",
+      "Custom diet plan & full body checkup",
+      "Steam & sauna facility",
+      "Protein shake after workout",
+      "Priority support",
+      "Advanced calorie tracker",
+      "Monthly fitness workshop",
+      "Body transformation guidance"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "VIP Plan",
+    "price": 99,
+    "description": "Exclusive fitness experience with luxury facilities.",
+    "features": [
+      "24/7 VIP gym zone access",
+      "Unlimited personal trainer sessions",
+      "Therapist & physiotherapist support",
+      "Premium diet plan & nutritionist",
+      "Private yoga trainer",
+      "Fitness progress dashboard",
+      "Monthly health seminar",
+      "Spa & massage facility",
+      "Free supplement package",
+      "Exclusive gym merchandise"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Basic Plan",
+    "price": 29,
+    "description": "Best for beginners who want to start their fitness journey.",
+    "features": [
+      "Access to gym (8AM - 8PM)",
+      "Cardio & weight section use",
+      "1 fitness assessment",
+      "Locker facility",
+      "No personal trainer",
+      "Basic workout guide",
+      "Free body weight measurement"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Pro Plan",
+    "price": 49,
+    "description": "Perfect for regular gym users with trainer support.",
+    "features": [
+      "24/7 gym access",
+      "Personal trainer (4 sessions/month)",
+      "Diet & workout chart",
+      "Group classes included",
+      "Free Wi-Fi & locker",
+      "Mobile app access",
+      "Weekly fitness report",
+      "Free yoga session (1/month)",
+      "Discount on supplements"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Elite Plan",
+    "price": 79,
+    "description": "Premium package for serious fitness goals.",
+    "features": [
+      "24/7 unlimited access",
+      "Dedicated personal trainer",
+      "Custom diet plan & full body checkup",
+      "Steam & sauna facility",
+      "Protein shake after workout",
+      "Priority support",
+      "Advanced calorie tracker",
+      "Monthly fitness workshop",
+      "Body transformation guidance"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "VIP Plan",
+    "price": 99,
+    "description": "Exclusive fitness experience with luxury facilities.",
+    "features": [
+      "24/7 VIP gym zone access",
+      "Unlimited personal trainer sessions",
+      "Therapist & physiotherapist support",
+      "Premium diet plan & nutritionist",
+      "Private yoga trainer",
+      "Fitness progress dashboard",
+      "Monthly health seminar",
+      "Spa & massage facility",
+      "Free supplement package",
+      "Exclusive gym merchandise"
+    ]
+  }
+  ,
+  {
+    "id": 9,
+    "title": "VIP Plan",
+    "price": 99,
+    "description": "Exclusive fitness experience with luxury facilities.",
+    "features": [
+      "24/7 VIP gym zone access",
+      "Unlimited personal trainer sessions",
+      "Therapist & physiotherapist support",
+      "Premium diet plan & nutritionist",
+      "Private yoga trainer",
+      "Fitness progress dashboard",
+      "Monthly health seminar",
+      "Spa & massage facility",
+      "Free supplement package",
+      "Exclusive gym merchandise"
+    ]
+  }
+]
